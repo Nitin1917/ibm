@@ -55,4 +55,4 @@ spam-email-agent/
 - Check emails directly from an inbox
 
 ## Author
-Praveen Kumar R, 3rd year CSE, Meenakshi College of Engineering
+Nithish K, 3rd year CSE, Meenakshi College of Engineering
